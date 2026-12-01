@@ -10,6 +10,6 @@ export function Footer({ t }: { t: Copy["footer"] }) {
       <div><h2>{t.explore}</h2><a href="#services">{t.links.services}</a><a href="#pricing">{t.links.pricing}</a><a href="#team">{t.links.team}</a></div>
       <div><h2>{t.getInTouch}</h2><a href="#contact">{t.enquiry}</a><p>{t.phone}: <a href="tel:+61422559527">0422 559 527</a></p><p>{t.email}: <a href="mailto:info@loveathome.com.au">info@loveathome.com.au</a></p></div>
     </div>
-    <div className="container footer-bottom"><span>© {new Date().getFullYear()} Love At Home</span><span><a href="https://drive.google.com/file/d/18ZRxlLqQywxnVmFWVbqedGJl1gZxIHAX/view" target="_blank" rel="noopener noreferrer">{t.privacy}</a></span></div>
+    <div className="container footer-bottom"><span>© {new Date().getFullYear()} Love At Home</span><span><a href="/privacy/">{t.privacy}</a></span></div>
   </footer>;
 }
